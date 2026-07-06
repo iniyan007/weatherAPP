@@ -13,7 +13,7 @@ export interface WeatherForecast {
   providedIn: 'root',
 })
 export class WeatherService {
-  private apiUrl = 'http://localhost:5000/weatherforecast';
+  private apiUrl = 'https://sampleapi20260706g3-bvdacte9b0dvhudv.canadacentral-01.azurewebsites.net/Weatherforecast';
 
   constructor(private http: HttpClient) {}
 
